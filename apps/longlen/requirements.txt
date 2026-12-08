@@ -7,3 +7,7 @@ databricks-sql-connector~=3.7.5
 databricks-sdk~=0.157.0
 python-dotenv~=1.2.4
 dash-ag-grid~=31.3.1
+msal>=1.31,<2
+Flask-Session>=0.8,<0.9
+cachelib>=0.13,<0.14
+pyodbc>=5.2,<6
